@@ -1,0 +1,142 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "61a6dbda946bc5fef70183e5c81284f7f59f7f250ddfa6a0982d162a79fe12d8"
+  },
+  {
+    "path": "README.md",
+    "sha256": "f26e5fe0e38ea5a6225585803a5f7b51bf0e0f7660288fcff19d119c73c79278"
+  },
+  {
+    "path": "VERIFICATION.md",
+    "sha256": "8616be3bcebf0cc39615f916cd5dd7a20b74c5cef3e85f849b3c9011216d0b23"
+  },
+  {
+    "path": "build.ps1",
+    "sha256": "3f0b0b4a1ccc13ed9df49d320de729e31ee897663b8cdd75bf180eebf2dfce79"
+  },
+  {
+    "path": "cmd/rsbm-api/main.go",
+    "sha256": "ec885e124254e1bf3ec6f29ad912085e72fb0925b432c1fc9517e988c6b87492"
+  },
+  {
+    "path": "config/demo.example.json",
+    "sha256": "3a1211faf742f67df36df7e8c261b593e37e216a59acbbdb8d12c4832d75900b"
+  },
+  {
+    "path": "config/postgres.example.json",
+    "sha256": "99d63f572e76e363683d74cea1163ae62f3bc09d295701297772fd813a04cf7f"
+  },
+  {
+    "path": "go.mod",
+    "sha256": "d002665776f95ba7ce70c4365ad9ea7f928cc6773092c2ea7c39a481bbe5c69b"
+  },
+  {
+    "path": "go.sum",
+    "sha256": "2e1181d09482380cd5a31333d19dec1f8214a5275d492f046078dcfe27934010"
+  },
+  {
+    "path": "internal/service/assets/docs.html",
+    "sha256": "d3bf4dbc066bc8bc17c99d4ebb52b38b9d001d6ade59db90462663296b6ed079"
+  },
+  {
+    "path": "internal/service/assets/openapi.json",
+    "sha256": "fa6b566d8a6a3f8b5d1d2dc3be9bea1893e50c17d4681cce5638db024e1f440d"
+  },
+  {
+    "path": "internal/service/config.go",
+    "sha256": "274d3ff44864a488eb7cfeecc6afbd3ad119fb056243c463d91d9e4d3dacca42"
+  },
+  {
+    "path": "internal/service/demo.go",
+    "sha256": "85c2ef22498aaf57a3c0604d7d31a99078e4a38a692b32aee2540da99136f1c2"
+  },
+  {
+    "path": "internal/service/period.go",
+    "sha256": "fb5617fafec303f6ca219b7766c4b40a2d45eba02eb9e991cd60b23c358e2346"
+  },
+  {
+    "path": "internal/service/postgres.go",
+    "sha256": "ea8ea78c35835dcb8c7a273d74bc2d82aab490ee2a205a42a6448d827b62b838"
+  },
+  {
+    "path": "internal/service/postgres_test.go",
+    "sha256": "6211a38ee03215fd78464561d9fdd70eb77a9654c04cda377ef4c4994bab0a2b"
+  },
+  {
+    "path": "internal/service/query.go",
+    "sha256": "13fcddc95a6457011f28d460452f51880c14acb417247dee4da70ec26d5394d8"
+  },
+  {
+    "path": "internal/service/server.go",
+    "sha256": "5691d3ddcbb098ddea63b44cd42d458ea511d9bcfc920bdd03683050de51d2ab"
+  },
+  {
+    "path": "internal/service/service_test.go",
+    "sha256": "b867cb879e0e7e929f8dbc0b948747b357e0cb25005a318d65a4865d91e52895"
+  },
+  {
+    "path": "internal/service/sql/pengunjung.sql",
+    "sha256": "a0a814770ad00153a18310746cddd6cb590ae499c82348c44efa4cca8f45ad39"
+  },
+  {
+    "path": "internal/service/sql/ranap-jenis-pasien.sql",
+    "sha256": "5dc845c9ab38c22d71e76c85147c106f140aec3151674347d8e405c73b3dc5f4"
+  },
+  {
+    "path": "internal/service/sql/rs-jenis-pasien.sql",
+    "sha256": "9c77b1da486ca3cd247c5971fd132779f5f4ce9817154456ce158b54b3657c42"
+  },
+  {
+    "path": "internal/service/sql/tempat-tidur.sql",
+    "sha256": "6602ce96ad7b58158c5ec4100148a5e6ff24195385ec622a26627d4748c9e257"
+  },
+  {
+    "path": "internal/service/sql/top-diagnosis.sql",
+    "sha256": "6cec1089f3f8d9e4366e92e598ced36756d560df31ca8789c60f6fe0fc364368"
+  },
+  {
+    "path": "internal/service/sql/tren-rajal.sql",
+    "sha256": "94e074bd544016515712b70a9f28a08e02782fbe3be57b36c95631885cd4541f"
+  },
+  {
+    "path": "internal/service/sql/tren-ranap.sql",
+    "sha256": "275c4c1410404b5ce517eb3ee6d93f5e5f8bab32900b3ca8b2b394a36e5af413"
+  },
+  {
+    "path": "internal/service/testdata/schema.sql",
+    "sha256": "1860a8367c9f4fd3bdc0fd4a7a68c41e5172394d324ae502528a7babf0db1e64"
+  },
+  {
+    "path": "internal/service/types.go",
+    "sha256": "3eda571c90f2fd7522d7c06f959f9ebcc444a07b3f52070215d05c0cf3b1c230"
+  },
+  {
+    "path": "start-dev.ps1",
+    "sha256": "ade86a12e8f63836d2793c017e3aea311c94b23075ad7f07f129fa07990486b6"
+  },
+  {
+    "path": "verify-dev.ps1",
+    "sha256": "3211dbcbeaf9cb434b2d8539e132ce0c0771b4f99a92b49cbe2fb16ea4e5513a"
+  },
+  {
+    "path": "internal/service/env.go",
+    "sha256": "ea7d746b1c9945c76048d428aa080f86eefcee4e005c805f30521f6ec76d879e"
+  },
+  {
+    "path": "internal/service/env_test.go",
+    "sha256": "207e7f6064b88e63fbfbbcee5759ecf208bcfe6c63418fcb869f48cb75241e66"
+  },
+  {
+    "path": ".env.example",
+    "sha256": "42d73f0257b0ec9e8ab03aae90f48fc75c0451bdc18ccdae74ed880b7d7f184d"
+  },
+  {
+    "path": "ENV-PATCH-SHA256.json",
+    "sha256": "4e14bc3fa0a504e49e12191fab5afb8ed0e520a692c2ee38439432fd7b72d52c"
+  },
+  {
+    "path": "ENV-VERIFICATION-20261223.md",
+    "sha256": "c43d1ef0853854255f6758cba703c16b1a7bbad607f8d90f9a637bab4055470d"
+  }
+]

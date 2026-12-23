@@ -1,0 +1,357 @@
+<!doctype html>
+<!-- Jhon | 2026-12-22 21:58 WITA | TAMBAH: Dokumentasi API mandiri; dihasilkan build-docs.cjs. -->
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>API RSBM · Dokumentasi SMART Bali</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f7f5;color:#203a35;font:15px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}a{color:#136f63;text-decoration:none}button,input{font:inherit}button,a,input{outline-offset:4px}.shell{max-width:1500px;margin:auto;display:grid;grid-template-columns:265px minmax(0,1fr)}aside{position:sticky;top:0;height:100vh;padding:32px 22px;border-right:1px solid #dce6e0;background:#f9fbf9;overflow:auto}.brand{font-weight:800;font-size:23px;letter-spacing:-1px}.brand em{color:#136f63;font-style:normal}.version{font-size:12px;color:#73857d;margin-bottom:25px}nav{display:grid;gap:5px}nav a{font-size:13px;color:#4b625b;padding:8px 10px;border-radius:7px}nav a:hover,nav a:focus{background:#e5efe8;color:#135b50}.nav-title{font-size:10px;letter-spacing:1.7px;font-weight:700;color:#85978c;margin:25px 10px 8px}main{min-width:0;padding:45px 5vw 70px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:#608076;font-weight:750}h1{font-size:clamp(32px,4.4vw,49px);line-height:1.15;letter-spacing:-1.8px;margin:12px 0 18px;max-width:700px}h2{font-size:23px;letter-spacing:-.6px;margin:6px 0 10px;line-height:1.3}h3{font-size:17px}.lead{color:#60766c;max-width:720px;font-size:17px}.banner{background:#fff4dc;border:1px solid #ead6a7;border-radius:10px;padding:14px 18px;color:#7a5a20;font-size:13px;margin:22px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}.stats div{border:1px solid #dce6df;border-radius:10px;background:#fff;padding:16px 20px}.stats strong{display:block;font-size:24px}.stats span{font-size:12px;color:#6d8177}.search{width:100%;padding:13px 16px;border:1px solid #ccdbd0;border-radius:9px;background:#fff;margin:8px 0 25px;color:#203a35}.endpoint,.info{background:#fff;border:1px solid #dce6df;border-radius:14px;padding:27px;margin:0 0 24px;scroll-margin-top:18px;min-width:0}.section-head{display:flex;justify-content:space-between;gap:10px;align-items:start}.pill{background:#eaf2ec;color:#44715b;border:1px solid #d9e7dc;border-radius:25px;font-size:10px;white-space:nowrap;padding:4px 9px}.route{display:flex;gap:12px;align-items:center;background:#f0f5f1;border:1px solid #dfe9e1;padding:11px 13px;border-radius:8px;font-size:12px;min-width:0}.route b{font-size:10px;color:#136f63}.route code{overflow-wrap:anywhere}.endpoint p{font-size:14px;color:#5a7065}.preview{margin:20px 0;padding:16px;border:1px solid #e4ece5;background:#fcfdfb;border-radius:9px}.preview-label{display:block;font-size:9px;letter-spacing:1.4px;color:#849184;margin-bottom:15px}svg{display:block;width:100%;height:auto;max-height:270px}svg text{font:10px system-ui;fill:#708177}.legend{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;font-size:11px;color:#62776b}.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.kpis,.config-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.kpis>div,.config-grid>div{border:1px solid #e1e9df;border-radius:8px;padding:15px;display:grid;gap:5px}.kpis strong{font-size:31px;line-height:1.2}.kpis span,.kpis small,.config-grid small{font-size:11px;color:#758378}.config-grid strong{font-size:12px;font-weight:600}.note{border-left:3px solid #c4d5c4;padding:8px 12px;margin:15px 0;color:#677b6f;background:#f8faf6;font-size:12px}.tabs{display:flex;gap:7px;margin-top:20px;border-bottom:1px solid #e4ebe3}.tabs button{background:none;border:0;color:#7b8a81;padding:9px 13px;cursor:pointer;font-size:12px;border-bottom:2px solid transparent}.tabs button[aria-selected=true]{color:#136f63;border-bottom-color:#136f63;font-weight:700}pre{font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;background:#132b26;color:#d7e8de;padding:20px;border-radius:0 0 8px 8px;overflow:auto;max-height:450px;margin:0;tab-size:2}pre[hidden],section[hidden]{display:none}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;border-bottom:1px solid #e6ece6;padding:10px 8px;vertical-align:top}th{color:#627b6d}code{font-family:ui-monospace,monospace}.info p,.info li{font-size:13px;color:#5c7265}.foot{font-size:12px;color:#809084;margin-top:35px}.empty{padding:20px;background:#fff;border-radius:8px}.intro-meta{display:flex;gap:12px;align-items:center;font-size:11px;color:#7b8c80}.dot{height:7px;width:7px;background:#c59738;display:inline-block;border-radius:50%;margin-right:6px}
+@media(max-width:900px){.shell{grid-template-columns:210px minmax(0,1fr)}aside{padding:25px 13px}main{padding:32px 24px}.endpoint,.info{padding:20px}.pill{display:none}}
+@media(max-width:640px){.shell{display:block}aside{height:auto;position:relative;padding:18px;border-right:0;border-bottom:1px solid #dce6e0}aside nav{display:flex;overflow:auto;gap:5px}aside .nav-title,.version{display:none}nav a{white-space:nowrap}main{padding:25px 15px}.brand{font-size:20px}.stats{gap:8px}.stats div{padding:12px}.stats strong{font-size:20px}.stats span{font-size:10px}.endpoint,.info{padding:17px}h2{font-size:21px}.config-grid{grid-template-columns:1fr}.route{font-size:10px;padding:10px}.preview{padding:10px}pre{padding:14px;font-size:11px}.section-head{display:block}}
+@media print{aside,.search,.tabs{display:none}.shell{display:block}main{padding:0}.endpoint,.info{break-inside:avoid}pre{max-height:none;white-space:pre-wrap;background:#f2f5f2;color:#123}body{background:white}}
+</style></head><body><div class="shell"><aside><div class="brand">RSBM<span> / </span><em>API</em></div><div class="version">SMART Bali · Draft v0.3</div><nav aria-label="Navigasi dokumentasi"><a href="#overview">Ringkasan</a><a href="#auth">Autentikasi & periode</a><span class="nav-title">ENDPOINTS</span><a href="#dashboard-pelayanan">Dashboard pelayanan</a><a href="#dashboard-tempat-tidur">Dashboard tempat tidur</a><a href="#pengunjung">Registrasi per instalasi</a><a href="#tren-rajal">Tren kunjungan rawat jalan</a><a href="#tren-ranap">Tren kunjungan rawat inap</a><a href="#ranap-jenis-pasien">Rawat inap berdasarkan jenis pasien</a><a href="#rs-jenis-pasien">Kunjungan Rumah Sakit Berdasarkan Jenis Pasien</a><a href="#top-diagnosis">Sepuluh diagnosis terbanyak</a><a href="#tempat-tidur">Tempat tidur saat ini</a><span class="nav-title">REFERENSI</span><a href="#definitions">Definisi indikator</a><a href="#errors">Error & data kosong</a><a href="#acceptance">Pemeriksaan sebelum live</a></nav></aside><main>
+<header id="overview"><span class="eyebrow">Developer documentation</span><h1>Executive Report.<br>Siap dipetakan ke SMART Bali.</h1><p class="lead">Kontrak API RSBM untuk menyajikan data agregat pelayanan, tren kunjungan, penjamin rawat inap, dan ketersediaan tempat tidur.</p><div class="intro-meta"><span><i class="dot"></i>Rancangan · Belum live</span><span>22 Desember 2026</span></div></header>
+<div class="banner"><strong>Seluruh angka adalah contoh sintetis.</strong> Halaman ini mendokumentasikan implementasi API Go v0.3. Pratinjau di sini tetap sintetis, bukan respons API runtime. Domain rsbm.example.com hanya placeholder; mode API ditandai header X-RSBM-Data-Mode.</div>
+<div class="stats"><div><strong>9</strong><span>Kontrak endpoint</span></div><div><strong>7</strong><span>Sumber chart agregat</span></div><div><strong>GET</strong><span>Metode integrasi SMART</span></div></div>
+<section class="info" id="auth"><span class="eyebrow">Integration contract</span><h2>Autentikasi & periode</h2><p>SMART/Bali Satu Data menarik data dari HTTPS API RSBM. Dashboard, chart, dan filter memvalidasi Bearer Token integrasi yang didaftarkan pada CMS. Token tidak harus JWT; endpoint ini tidak mensyaratkan header HMAC BPJS.</p><pre><code>Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;
+Accept: application/json</code></pre><div class="table-wrap"><table><thead><tr><th>Mode CMS</th><th>Parameter request</th><th>Format</th></tr></thead><tbody><tr><td>daily / daily-single</td><td>start_date, end_date / date</td><td>YYYY-MM-DD</td></tr><tr><td>monthly / monthly-single</td><td>start_month, end_month / month</td><td>YYYY-MM</td></tr><tr><td>yearly / yearly-single</td><td>start_year, end_year / year</td><td>YYYY</td></tr><tr><td>realtime</td><td>Tanpa parameter waktu</td><td>Snapshot saat ini</td></tr></tbody></table></div><p>Contoh historis di halaman ini memakai daily, 20–22 Desember 2026, WITA. Normalisasi awal inklusif dan akhir eksklusif pada awal hari berikutnya. Mode periode dipilih pada CMS, bukan diasumsikan diterima chart sebagai filter_period. Mode bulanan/tahunan memerlukan normalisasi dan agregasi yang ditetapkan saat implementasi.</p><p><strong>Detail modal belum termasuk:</strong> token sesi pengguna SMART berbeda dari token integrasi dan membutuhkan kontrak validasi resmi tersendiri.</p></section>
+<label for="endpoint-search" class="eyebrow">Cari endpoint</label><input id="endpoint-search" class="search" type="search" placeholder="Cari: rawat inap, jenis pasien, tren…" autocomplete="off"><p id="search-count" aria-live="polite"></p><p id="no-results" class="empty" hidden>Tidak ada endpoint yang cocok. Coba kata lain.</p>
+<section id="dashboard-pelayanan" class="endpoint" data-search="dashboard-pelayanan dashboard pelayanan konfigurasi enam chart historis. daftarkan periode daily di cms; url dashboard ini adalah usulan, bukan endpoint aktif.">
+    <div class="section-head"><div><span class="eyebrow">Konfigurasi</span><h2>Dashboard pelayanan</h2></div><span class="pill">Kontrak v0.3</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/dashboards/pelayanan</code></div><p>Konfigurasi enam chart historis. Daftarkan periode daily di CMS; URL dashboard ini adalah usulan, bukan endpoint aktif.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><div class="config-grid"><div><small>summary-grid</small><strong>Registrasi per Instalasi</strong></div><div><small>line</small><strong>Tren Registrasi Rawat Jalan</strong></div><div><small>line-table</small><strong>Tren Rawat Inap — Masuk, Keluar, Masih Dirawat</strong></div><div><small>bar-table</small><strong>Registrasi Rawat Inap Berdasarkan Jenis Pasien</strong></div><div><small>bar-table</small><strong>Kunjungan Rumah Sakit Berdasarkan Jenis Pasien</strong></div><div><small>bar-table</small><strong>Sepuluh Diagnosis Terbanyak — Kemunculan Diagnosis</strong></div></div></div>
+    <div class="note">Konfigurasi mencakup tren RJ, tren RI, jenis pasien khusus RI dan seluruh RS.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Dashboard pelayanan"><button type="button" role="tab" id="tab-dashboard-pelayanan-request" aria-controls="dashboard-pelayanan-request" aria-selected="false" tabindex="-1" data-panel="dashboard-pelayanan-request">Request</button><button type="button" role="tab" id="tab-dashboard-pelayanan-response" aria-controls="dashboard-pelayanan-response" aria-selected="true" data-panel="dashboard-pelayanan-response">Response 200</button></div>
+    <pre id="dashboard-pelayanan-request" role="tabpanel" aria-labelledby="tab-dashboard-pelayanan-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/dashboards/pelayanan?start_date=2026-12-20&amp;end_date=2026-12-22
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="dashboard-pelayanan-response" role="tabpanel" aria-labelledby="tab-dashboard-pelayanan-response"><code>{
+  &quot;data&quot;: {
+    &quot;name&quot;: &quot;Executive Report RSBM — Pelayanan&quot;,
+    &quot;filters&quot;: [],
+    &quot;charts&quot;: [
+      {
+        &quot;chart_type&quot;: &quot;summary-grid&quot;,
+        &quot;title&quot;: &quot;Registrasi per Instalasi&quot;,
+        &quot;column&quot;: &quot;col-md-4&quot;,
+        &quot;api_url&quot;: &quot;https://rsbm.example.com/api/smart-dashboard/charts/pengunjung&quot;
+      },
+      {
+        &quot;chart_type&quot;: &quot;line&quot;,
+        &quot;title&quot;: &quot;Tren Registrasi Rawat Jalan&quot;,
+        &quot;column&quot;: &quot;col-md-12&quot;,
+        &quot;api_url&quot;: &quot;https://rsbm.example.com/api/smart-dashboard/charts/tren-rajal&quot;,
+        &quot;yaxis&quot;: {
+          &quot;title&quot;: &quot;Registrasi&quot;,
+          &quot;min&quot;: 0
+        }
+      },
+      {
+        &quot;chart_type&quot;: &quot;line-table&quot;,
+        &quot;title&quot;: &quot;Tren Rawat Inap — Masuk, Keluar, Masih Dirawat&quot;,
+        &quot;column&quot;: &quot;col-md-12&quot;,
+        &quot;api_url&quot;: &quot;https://rsbm.example.com/api/smart-dashboard/charts/tren-ranap&quot;,
+        &quot;yaxis&quot;: {
+          &quot;title&quot;: &quot;Registrasi rawat inap&quot;,
+          &quot;min&quot;: 0
+        }
+      },
+      {
+        &quot;chart_type&quot;: &quot;bar-table&quot;,
+        &quot;title&quot;: &quot;Registrasi Rawat Inap Berdasarkan Jenis Pasien&quot;,
+        &quot;column&quot;: &quot;col-md-6&quot;,
+        &quot;api_url&quot;: &quot;https://rsbm.example.com/api/smart-dashboard/charts/ranap-jenis-pasien&quot;
+      },
+      {
+        &quot;chart_type&quot;: &quot;bar-table&quot;,
+        &quot;title&quot;: &quot;Kunjungan Rumah Sakit Berdasarkan Jenis Pasien&quot;,
+        &quot;column&quot;: &quot;col-md-6&quot;,
+        &quot;api_url&quot;: &quot;https://rsbm.example.com/api/smart-dashboard/charts/rs-jenis-pasien&quot;
+      },
+      {
+        &quot;chart_type&quot;: &quot;bar-table&quot;,
+        &quot;title&quot;: &quot;Sepuluh Diagnosis Terbanyak — Kemunculan Diagnosis&quot;,
+        &quot;column&quot;: &quot;col-md-6&quot;,
+        &quot;api_url&quot;: &quot;https://rsbm.example.com/api/smart-dashboard/charts/top-diagnosis&quot;
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="dashboard-tempat-tidur" class="endpoint" data-search="dashboard-tempat-tidur dashboard tempat tidur konfigurasi snapshot tempat tidur. gunakan periode realtime pada cms.">
+    <div class="section-head"><div><span class="eyebrow">Konfigurasi</span><h2>Dashboard tempat tidur</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/dashboards/tempat-tidur</code></div><p>Konfigurasi snapshot tempat tidur. Gunakan periode realtime pada CMS.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><div class="config-grid"><div><small>bar-table</small><strong>Tempat Tidur Saat Ini per Kelas</strong></div></div></div>
+    <div class="note">Tidak menyatakan histori tempat tidur.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Dashboard tempat tidur"><button type="button" role="tab" id="tab-dashboard-tempat-tidur-request" aria-controls="dashboard-tempat-tidur-request" aria-selected="false" tabindex="-1" data-panel="dashboard-tempat-tidur-request">Request</button><button type="button" role="tab" id="tab-dashboard-tempat-tidur-response" aria-controls="dashboard-tempat-tidur-response" aria-selected="true" data-panel="dashboard-tempat-tidur-response">Response 200</button></div>
+    <pre id="dashboard-tempat-tidur-request" role="tabpanel" aria-labelledby="tab-dashboard-tempat-tidur-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/dashboards/tempat-tidur
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="dashboard-tempat-tidur-response" role="tabpanel" aria-labelledby="tab-dashboard-tempat-tidur-response"><code>{
+  &quot;data&quot;: {
+    &quot;name&quot;: &quot;Executive Report RSBM — Tempat Tidur Saat Ini&quot;,
+    &quot;filters&quot;: [],
+    &quot;charts&quot;: [
+      {
+        &quot;chart_type&quot;: &quot;bar-table&quot;,
+        &quot;title&quot;: &quot;Tempat Tidur Saat Ini per Kelas&quot;,
+        &quot;column&quot;: &quot;col-md-12&quot;,
+        &quot;api_url&quot;: &quot;https://rsbm.example.com/api/smart-dashboard/charts/tempat-tidur&quot;
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="pengunjung" class="endpoint" data-search="pengunjung registrasi per instalasi jumlah registrasi berdasarkan instalasi ruangan terakhir dalam periode.">
+    <div class="section-head"><div><span class="eyebrow">summary-grid</span><h2>Registrasi per instalasi</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/charts/pengunjung</code></div><p>Jumlah registrasi berdasarkan instalasi ruangan terakhir dalam periode.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><div class="kpis"><div><span>Registrasi Rawat Jalan</span><strong>120</strong><small>registrasi</small></div><div><span>Registrasi IGD</span><strong>35</strong><small>registrasi</small></div></div></div>
+    <div class="note">Bukan pasien unik. Source: getPengunjung, MainController.php:3182.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Registrasi per instalasi"><button type="button" role="tab" id="tab-pengunjung-request" aria-controls="pengunjung-request" aria-selected="false" tabindex="-1" data-panel="pengunjung-request">Request</button><button type="button" role="tab" id="tab-pengunjung-response" aria-controls="pengunjung-response" aria-selected="true" data-panel="pengunjung-response">Response 200</button></div>
+    <pre id="pengunjung-request" role="tabpanel" aria-labelledby="tab-pengunjung-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/charts/pengunjung?start_date=2026-12-20&amp;end_date=2026-12-22
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="pengunjung-response" role="tabpanel" aria-labelledby="tab-pengunjung-response"><code>{
+  &quot;data&quot;: {
+    &quot;series&quot;: [
+      {
+        &quot;label&quot;: &quot;Registrasi Rawat Jalan&quot;,
+        &quot;data&quot;: 120,
+        &quot;unit&quot;: &quot;registrasi&quot;
+      },
+      {
+        &quot;label&quot;: &quot;Registrasi IGD&quot;,
+        &quot;data&quot;: 35,
+        &quot;unit&quot;: &quot;registrasi&quot;
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="tren-rajal" class="endpoint" data-search="tren-rajal tren kunjungan rawat jalan registrasi rawat jalan per hari: terdaftar, diperiksa, belum diperiksa, dan batal registrasi.">
+    <div class="section-head"><div><span class="eyebrow">line</span><h2>Tren kunjungan rawat jalan</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/charts/tren-rajal</code></div><p>Registrasi rawat jalan per hari: terdaftar, diperiksa, belum diperiksa, dan batal registrasi.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><svg viewBox="0 0 700 235" role="img" aria-label="Pratinjau grafik dari angka sintetis"><line x1="45" y1="190" x2="680" y2="190" stroke="#cbd7d4"/><line x1="45" y1="190" x2="680" y2="190" stroke="#e5ece9"/><text x="35" y="194" text-anchor="end">0</text><line x1="45" y1="146.25" x2="680" y2="146.25" stroke="#e5ece9"/><text x="35" y="150.25" text-anchor="end">30</text><line x1="45" y1="102.5" x2="680" y2="102.5" stroke="#e5ece9"/><text x="35" y="106.5" text-anchor="end">60</text><line x1="45" y1="58.75" x2="680" y2="58.75" stroke="#e5ece9"/><text x="35" y="62.75" text-anchor="end">90</text><line x1="45" y1="15" x2="680" y2="15" stroke="#e5ece9"/><text x="35" y="19" text-anchor="end">120</text><polyline points="150,15 360,44.16666666666666 570,190" fill="none" stroke="#136f63" stroke-width="3"/><circle cx="150" cy="15" r="4" fill="#136f63"><title>Terdaftar: 120</title></circle><circle cx="360" cy="44.16666666666666" r="4" fill="#136f63"><title>Terdaftar: 100</title></circle><circle cx="570" cy="190" r="4" fill="#136f63"><title>Terdaftar: 0</title></circle><polyline points="150,29.583333333333343 360,58.75 570,190" fill="none" stroke="#2e78bc" stroke-width="3"/><circle cx="150" cy="29.583333333333343" r="4" fill="#2e78bc"><title>Diperiksa: 110</title></circle><circle cx="360" cy="58.75" r="4" fill="#2e78bc"><title>Diperiksa: 90</title></circle><circle cx="570" cy="190" r="4" fill="#2e78bc"><title>Diperiksa: 0</title></circle><polyline points="150,178.33333333333334 360,176.875 570,190" fill="none" stroke="#df8e27" stroke-width="3"/><circle cx="150" cy="178.33333333333334" r="4" fill="#df8e27"><title>Belum diperiksa: 8</title></circle><circle cx="360" cy="176.875" r="4" fill="#df8e27"><title>Belum diperiksa: 9</title></circle><circle cx="570" cy="190" r="4" fill="#df8e27"><title>Belum diperiksa: 0</title></circle><polyline points="150,187.08333333333334 360,188.54166666666666 570,190" fill="none" stroke="#a15da5" stroke-width="3"/><circle cx="150" cy="187.08333333333334" r="4" fill="#a15da5"><title>Batal registrasi: 2</title></circle><circle cx="360" cy="188.54166666666666" r="4" fill="#a15da5"><title>Batal registrasi: 1</title></circle><circle cx="570" cy="190" r="4" fill="#a15da5"><title>Batal registrasi: 0</title></circle><text x="150" y="212" text-anchor="middle">2026-12-20</text><text x="360" y="212" text-anchor="middle">2026-12-21</text><text x="570" y="212" text-anchor="middle">2026-12-22</text></svg><div class="legend"><span><i style="background:#136f63"></i>Terdaftar</span><span><i style="background:#2e78bc"></i>Diperiksa</span><span><i style="background:#df8e27"></i>Belum diperiksa</span><span><i style="background:#a15da5"></i>Batal registrasi</span></div></div>
+    <div class="note">Source: getTrendKunjunganPasienRajal:3312. Porting harus menghormati filter; source lama memakai tiga minggu berjalan.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Tren kunjungan rawat jalan"><button type="button" role="tab" id="tab-tren-rajal-request" aria-controls="tren-rajal-request" aria-selected="false" tabindex="-1" data-panel="tren-rajal-request">Request</button><button type="button" role="tab" id="tab-tren-rajal-response" aria-controls="tren-rajal-response" aria-selected="true" data-panel="tren-rajal-response">Response 200</button></div>
+    <pre id="tren-rajal-request" role="tabpanel" aria-labelledby="tab-tren-rajal-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/charts/tren-rajal?start_date=2026-12-20&amp;end_date=2026-12-22
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="tren-rajal-response" role="tabpanel" aria-labelledby="tab-tren-rajal-response"><code>{
+  &quot;data&quot;: {
+    &quot;categories&quot;: [
+      &quot;2026-12-20&quot;,
+      &quot;2026-12-21&quot;,
+      &quot;2026-12-22&quot;
+    ],
+    &quot;series&quot;: [
+      {
+        &quot;label&quot;: &quot;Terdaftar&quot;,
+        &quot;data&quot;: [
+          120,
+          100,
+          0
+        ]
+      },
+      {
+        &quot;label&quot;: &quot;Diperiksa&quot;,
+        &quot;data&quot;: [
+          110,
+          90,
+          0
+        ]
+      },
+      {
+        &quot;label&quot;: &quot;Belum diperiksa&quot;,
+        &quot;data&quot;: [
+          8,
+          9,
+          0
+        ]
+      },
+      {
+        &quot;label&quot;: &quot;Batal registrasi&quot;,
+        &quot;data&quot;: [
+          2,
+          1,
+          0
+        ]
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="tren-ranap" class="endpoint" data-search="tren-ranap tren kunjungan rawat inap pergerakan registrasi rawat inap per hari: masuk, keluar, dan masih dirawat pada akhir hari.">
+    <div class="section-head"><div><span class="eyebrow">line-table</span><h2>Tren kunjungan rawat inap</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/charts/tren-ranap</code></div><p>Pergerakan registrasi rawat inap per hari: masuk, keluar, dan masih dirawat pada akhir hari.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><svg viewBox="0 0 700 235" role="img" aria-label="Pratinjau grafik dari angka sintetis"><line x1="45" y1="190" x2="680" y2="190" stroke="#cbd7d4"/><line x1="45" y1="190" x2="680" y2="190" stroke="#e5ece9"/><text x="35" y="194" text-anchor="end">0</text><line x1="45" y1="146.25" x2="680" y2="146.25" stroke="#e5ece9"/><text x="35" y="150.25" text-anchor="end">11</text><line x1="45" y1="102.5" x2="680" y2="102.5" stroke="#e5ece9"/><text x="35" y="106.5" text-anchor="end">22</text><line x1="45" y1="58.75" x2="680" y2="58.75" stroke="#e5ece9"/><text x="35" y="62.75" text-anchor="end">32</text><line x1="45" y1="15" x2="680" y2="15" stroke="#e5ece9"/><text x="35" y="19" text-anchor="end">43</text><polyline points="150,141.1627906976744 360,149.30232558139534 570,157.4418604651163" fill="none" stroke="#136f63" stroke-width="3"/><circle cx="150" cy="141.1627906976744" r="4" fill="#136f63"><title>Masuk: 12</title></circle><circle cx="360" cy="149.30232558139534" r="4" fill="#136f63"><title>Masuk: 10</title></circle><circle cx="570" cy="157.4418604651163" r="4" fill="#136f63"><title>Masuk: 8</title></circle><polyline points="150,153.37209302325581 360,145.2325581395349 570,161.51162790697674" fill="none" stroke="#2e78bc" stroke-width="3"/><circle cx="150" cy="153.37209302325581" r="4" fill="#2e78bc"><title>Keluar: 9</title></circle><circle cx="360" cy="145.2325581395349" r="4" fill="#2e78bc"><title>Keluar: 11</title></circle><circle cx="570" cy="161.51162790697674" r="4" fill="#2e78bc"><title>Keluar: 7</title></circle><polyline points="150,15 360,19.069767441860478 570,15" fill="none" stroke="#df8e27" stroke-width="3"/><circle cx="150" cy="15" r="4" fill="#df8e27"><title>Masih dirawat (akhir hari): 43</title></circle><circle cx="360" cy="19.069767441860478" r="4" fill="#df8e27"><title>Masih dirawat (akhir hari): 42</title></circle><circle cx="570" cy="15" r="4" fill="#df8e27"><title>Masih dirawat (akhir hari): 43</title></circle><text x="150" y="212" text-anchor="middle">2026-12-20</text><text x="360" y="212" text-anchor="middle">2026-12-21</text><text x="570" y="212" text-anchor="middle">2026-12-22</text></svg><div class="legend"><span><i style="background:#136f63"></i>Masuk</span><span><i style="background:#2e78bc"></i>Keluar</span><span><i style="background:#df8e27"></i>Masih dirawat (akhir hari)</span></div></div>
+    <div class="note">Source: getTrendKunjunganPasienRanap:4253. Saldo awal contoh 40. Hari tanpa peristiwa membawa saldo sebelumnya. Source lama menimpa periode dengan dua minggu berjalan.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Tren kunjungan rawat inap"><button type="button" role="tab" id="tab-tren-ranap-request" aria-controls="tren-ranap-request" aria-selected="false" tabindex="-1" data-panel="tren-ranap-request">Request</button><button type="button" role="tab" id="tab-tren-ranap-response" aria-controls="tren-ranap-response" aria-selected="true" data-panel="tren-ranap-response">Response 200</button></div>
+    <pre id="tren-ranap-request" role="tabpanel" aria-labelledby="tab-tren-ranap-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/charts/tren-ranap?start_date=2026-12-20&amp;end_date=2026-12-22
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="tren-ranap-response" role="tabpanel" aria-labelledby="tab-tren-ranap-response"><code>{
+  &quot;data&quot;: {
+    &quot;categories&quot;: [
+      &quot;2026-12-20&quot;,
+      &quot;2026-12-21&quot;,
+      &quot;2026-12-22&quot;
+    ],
+    &quot;series&quot;: [
+      {
+        &quot;label&quot;: &quot;Masuk&quot;,
+        &quot;data&quot;: [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        &quot;label&quot;: &quot;Keluar&quot;,
+        &quot;data&quot;: [
+          9,
+          11,
+          7
+        ]
+      },
+      {
+        &quot;label&quot;: &quot;Masih dirawat (akhir hari)&quot;,
+        &quot;data&quot;: [
+          43,
+          42,
+          43
+        ]
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="ranap-jenis-pasien" class="endpoint" data-search="ranap-jenis-pasien rawat inap berdasarkan jenis pasien jumlah registrasi ranap per kelompok penjamin: bpjs, umum, asuransi lain, perusahaan, perjanjian, dan kelompok belum terpetakan.">
+    <div class="section-head"><div><span class="eyebrow">bar-table</span><h2>Rawat inap berdasarkan jenis pasien</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/charts/ranap-jenis-pasien</code></div><p>Jumlah registrasi ranap per kelompok penjamin: BPJS, Umum, Asuransi Lain, Perusahaan, Perjanjian, dan kelompok belum terpetakan.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><svg viewBox="0 0 700 235" role="img" aria-label="Pratinjau grafik dari angka sintetis"><line x1="45" y1="190" x2="680" y2="190" stroke="#cbd7d4"/><line x1="45" y1="190" x2="680" y2="190" stroke="#e5ece9"/><text x="35" y="194" text-anchor="end">0</text><line x1="45" y1="146.25" x2="680" y2="146.25" stroke="#e5ece9"/><text x="35" y="150.25" text-anchor="end">5</text><line x1="45" y1="102.5" x2="680" y2="102.5" stroke="#e5ece9"/><text x="35" y="106.5" text-anchor="end">10</text><line x1="45" y1="58.75" x2="680" y2="58.75" stroke="#e5ece9"/><text x="35" y="62.75" text-anchor="end">15</text><line x1="45" y1="15" x2="680" y2="15" stroke="#e5ece9"/><text x="35" y="19" text-anchor="end">20</text><rect x="70" y="15" width="52" height="175" rx="3" fill="#136f63"><title>Registrasi Rawat Inap: 20</title></rect><rect x="175" y="137.5" width="52" height="52.5" rx="3" fill="#136f63"><title>Registrasi Rawat Inap: 6</title></rect><rect x="280" y="172.5" width="52" height="17.5" rx="3" fill="#136f63"><title>Registrasi Rawat Inap: 2</title></rect><rect x="385" y="181.25" width="52" height="8.75" rx="3" fill="#136f63"><title>Registrasi Rawat Inap: 1</title></rect><rect x="490" y="181.25" width="52" height="8.75" rx="3" fill="#136f63"><title>Registrasi Rawat Inap: 1</title></rect><rect x="595" y="190" width="52" height="0" rx="3" fill="#136f63"><title>Registrasi Rawat Inap: 0</title></rect><text x="97.5" y="212" text-anchor="middle">BPJS</text><text x="202.5" y="212" text-anchor="middle">Umum</text><text x="307.5" y="212" text-anchor="middle">Asuransi Lain</text><text x="412.5" y="212" text-anchor="middle">Perusahaan</text><text x="517.5" y="212" text-anchor="middle">Perjanjian</text><text x="622.5" y="212" text-anchor="middle">Lainnya / Belum…</text></svg><div class="legend"><span><i style="background:#136f63"></i>Registrasi Rawat Inap</span></div></div>
+    <div class="note">Source: getKunjunganRSPerJenisPasien:2879. Batasi ke semua departemen ranap sesuai setting, bukan dataAll lintas RS. Kelompok tak dikenal jangan dibuang.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Rawat inap berdasarkan jenis pasien"><button type="button" role="tab" id="tab-ranap-jenis-pasien-request" aria-controls="ranap-jenis-pasien-request" aria-selected="false" tabindex="-1" data-panel="ranap-jenis-pasien-request">Request</button><button type="button" role="tab" id="tab-ranap-jenis-pasien-response" aria-controls="ranap-jenis-pasien-response" aria-selected="true" data-panel="ranap-jenis-pasien-response">Response 200</button></div>
+    <pre id="ranap-jenis-pasien-request" role="tabpanel" aria-labelledby="tab-ranap-jenis-pasien-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/charts/ranap-jenis-pasien?start_date=2026-12-20&amp;end_date=2026-12-22
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="ranap-jenis-pasien-response" role="tabpanel" aria-labelledby="tab-ranap-jenis-pasien-response"><code>{
+  &quot;data&quot;: {
+    &quot;categories&quot;: [
+      &quot;BPJS&quot;,
+      &quot;Umum&quot;,
+      &quot;Asuransi Lain&quot;,
+      &quot;Perusahaan&quot;,
+      &quot;Perjanjian&quot;,
+      &quot;Lainnya / Belum terpetakan&quot;
+    ],
+    &quot;series&quot;: [
+      {
+        &quot;label&quot;: &quot;Registrasi Rawat Inap&quot;,
+        &quot;data&quot;: [
+          20,
+          6,
+          2,
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="rs-jenis-pasien" class="endpoint" data-search="rs-jenis-pasien kunjungan rumah sakit berdasarkan jenis pasien jumlah registrasi rumah sakit seluruh instalasi dalam periode, dikelompokkan menurut penjamin: bpjs, umum, asuransi lain, perusahaan, perjanjian, dan kelompok belum terpetakan.">
+    <div class="section-head"><div><span class="eyebrow">bar-table</span><h2>Kunjungan Rumah Sakit Berdasarkan Jenis Pasien</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/charts/rs-jenis-pasien</code></div><p>Jumlah registrasi rumah sakit seluruh instalasi dalam periode, dikelompokkan menurut penjamin: BPJS, Umum, Asuransi Lain, Perusahaan, Perjanjian, dan kelompok belum terpetakan.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><svg viewBox="0 0 700 235" role="img" aria-label="Pratinjau grafik dari angka sintetis"><line x1="45" y1="190" x2="680" y2="190" stroke="#cbd7d4"/><line x1="45" y1="190" x2="680" y2="190" stroke="#e5ece9"/><text x="35" y="194" text-anchor="end">0</text><line x1="45" y1="146.25" x2="680" y2="146.25" stroke="#e5ece9"/><text x="35" y="150.25" text-anchor="end">38</text><line x1="45" y1="102.5" x2="680" y2="102.5" stroke="#e5ece9"/><text x="35" y="106.5" text-anchor="end">75</text><line x1="45" y1="58.75" x2="680" y2="58.75" stroke="#e5ece9"/><text x="35" y="62.75" text-anchor="end">113</text><line x1="45" y1="15" x2="680" y2="15" stroke="#e5ece9"/><text x="35" y="19" text-anchor="end">150</text><rect x="70" y="15" width="52" height="175" rx="3" fill="#136f63"><title>Registrasi Rumah Sakit: 150</title></rect><rect x="175" y="120" width="52" height="70" rx="3" fill="#136f63"><title>Registrasi Rumah Sakit: 60</title></rect><rect x="280" y="172.5" width="52" height="17.5" rx="3" fill="#136f63"><title>Registrasi Rumah Sakit: 15</title></rect><rect x="385" y="180.66666666666666" width="52" height="9.333333333333334" rx="3" fill="#136f63"><title>Registrasi Rumah Sakit: 8</title></rect><rect x="490" y="181.83333333333334" width="52" height="8.166666666666668" rx="3" fill="#136f63"><title>Registrasi Rumah Sakit: 7</title></rect><rect x="595" y="187.66666666666666" width="52" height="2.3333333333333335" rx="3" fill="#136f63"><title>Registrasi Rumah Sakit: 2</title></rect><text x="97.5" y="212" text-anchor="middle">BPJS</text><text x="202.5" y="212" text-anchor="middle">Umum</text><text x="307.5" y="212" text-anchor="middle">Asuransi Lain</text><text x="412.5" y="212" text-anchor="middle">Perusahaan</text><text x="517.5" y="212" text-anchor="middle">Perjanjian</text><text x="622.5" y="212" text-anchor="middle">Lainnya / Belum…</text></svg><div class="legend"><span><i style="background:#136f63"></i>Registrasi Rumah Sakit</span></div></div>
+    <div class="note">Source: getKunjunganRSPerJenisPasien:2879. dataAll memuat agregat lintas RS, sedangkan data berisi rincian per departemen. Bukan jumlah kunjungan unit/APD atau pasien unik. Penjamin memakai kelompok terakhir; kelompok tak terpetakan perlu dipertahankan di repository baru.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Kunjungan Rumah Sakit Berdasarkan Jenis Pasien"><button type="button" role="tab" id="tab-rs-jenis-pasien-request" aria-controls="rs-jenis-pasien-request" aria-selected="false" tabindex="-1" data-panel="rs-jenis-pasien-request">Request</button><button type="button" role="tab" id="tab-rs-jenis-pasien-response" aria-controls="rs-jenis-pasien-response" aria-selected="true" data-panel="rs-jenis-pasien-response">Response 200</button></div>
+    <pre id="rs-jenis-pasien-request" role="tabpanel" aria-labelledby="tab-rs-jenis-pasien-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/charts/rs-jenis-pasien?start_date=2026-12-20&amp;end_date=2026-12-22
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="rs-jenis-pasien-response" role="tabpanel" aria-labelledby="tab-rs-jenis-pasien-response"><code>{
+  &quot;data&quot;: {
+    &quot;categories&quot;: [
+      &quot;BPJS&quot;,
+      &quot;Umum&quot;,
+      &quot;Asuransi Lain&quot;,
+      &quot;Perusahaan&quot;,
+      &quot;Perjanjian&quot;,
+      &quot;Lainnya / Belum terpetakan&quot;
+    ],
+    &quot;series&quot;: [
+      {
+        &quot;label&quot;: &quot;Registrasi Rumah Sakit&quot;,
+        &quot;data&quot;: [
+          150,
+          60,
+          15,
+          8,
+          7,
+          2
+        ]
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="top-diagnosis" class="endpoint" data-search="top-diagnosis sepuluh diagnosis terbanyak jumlah kemunculan diagnosis menurut kode dan nama.">
+    <div class="section-head"><div><span class="eyebrow">bar-table</span><h2>Sepuluh diagnosis terbanyak</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/charts/top-diagnosis</code></div><p>Jumlah kemunculan diagnosis menurut kode dan nama.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><svg viewBox="0 0 700 235" role="img" aria-label="Pratinjau grafik dari angka sintetis"><line x1="45" y1="190" x2="680" y2="190" stroke="#cbd7d4"/><line x1="45" y1="190" x2="680" y2="190" stroke="#e5ece9"/><text x="35" y="194" text-anchor="end">0</text><line x1="45" y1="146.25" x2="680" y2="146.25" stroke="#e5ece9"/><text x="35" y="150.25" text-anchor="end">8</text><line x1="45" y1="102.5" x2="680" y2="102.5" stroke="#e5ece9"/><text x="35" y="106.5" text-anchor="end">16</text><line x1="45" y1="58.75" x2="680" y2="58.75" stroke="#e5ece9"/><text x="35" y="62.75" text-anchor="end">24</text><line x1="45" y1="15" x2="680" y2="15" stroke="#e5ece9"/><text x="35" y="19" text-anchor="end">32</text><rect x="175" y="15" width="52" height="175" rx="3" fill="#136f63"><title>Kemunculan diagnosis: 32</title></rect><rect x="490" y="75.15625" width="52" height="114.84375" rx="3" fill="#136f63"><title>Kemunculan diagnosis: 21</title></rect><text x="202.5" y="212" text-anchor="middle">CONTOH-A — Diag…</text><text x="517.5" y="212" text-anchor="middle">CONTOH-B — Diag…</text></svg><div class="legend"><span><i style="background:#136f63"></i>Kemunculan diagnosis</span></div></div>
+    <div class="note">Bukan otomatis pasien unik atau diagnosis utama. Source: getTopTenDiagnosa:2468.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Sepuluh diagnosis terbanyak"><button type="button" role="tab" id="tab-top-diagnosis-request" aria-controls="top-diagnosis-request" aria-selected="false" tabindex="-1" data-panel="top-diagnosis-request">Request</button><button type="button" role="tab" id="tab-top-diagnosis-response" aria-controls="top-diagnosis-response" aria-selected="true" data-panel="top-diagnosis-response">Response 200</button></div>
+    <pre id="top-diagnosis-request" role="tabpanel" aria-labelledby="tab-top-diagnosis-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/charts/top-diagnosis?start_date=2026-12-20&amp;end_date=2026-12-22
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="top-diagnosis-response" role="tabpanel" aria-labelledby="tab-top-diagnosis-response"><code>{
+  &quot;data&quot;: {
+    &quot;categories&quot;: [
+      &quot;CONTOH-A — Diagnosis sintetis A&quot;,
+      &quot;CONTOH-B — Diagnosis sintetis B&quot;
+    ],
+    &quot;series&quot;: [
+      {
+        &quot;label&quot;: &quot;Kemunculan diagnosis&quot;,
+        &quot;data&quot;: [
+          32,
+          21
+        ]
+      }
+    ]
+  }
+}</code></pre>
+  </section><section id="tempat-tidur" class="endpoint" data-search="tempat-tidur tempat tidur saat ini jumlah bed terpakai dan kosong per kelas, berdasarkan master saat ini.">
+    <div class="section-head"><div><span class="eyebrow">bar-table</span><h2>Tempat tidur saat ini</h2></div><span class="pill">Kontrak usulan</span></div>
+    <div class="route"><b>GET</b><code>/api/smart-dashboard/charts/tempat-tidur</code></div><p>Jumlah bed terpakai dan kosong per kelas, berdasarkan master saat ini.</p>
+    <div class="preview"><span class="preview-label">PRATINJAU · DATA SINTETIS</span><svg viewBox="0 0 700 235" role="img" aria-label="Pratinjau grafik dari angka sintetis"><line x1="45" y1="190" x2="680" y2="190" stroke="#cbd7d4"/><line x1="45" y1="190" x2="680" y2="190" stroke="#e5ece9"/><text x="35" y="194" text-anchor="end">0</text><line x1="45" y1="146.25" x2="680" y2="146.25" stroke="#e5ece9"/><text x="35" y="150.25" text-anchor="end">6</text><line x1="45" y1="102.5" x2="680" y2="102.5" stroke="#e5ece9"/><text x="35" y="106.5" text-anchor="end">13</text><line x1="45" y1="58.75" x2="680" y2="58.75" stroke="#e5ece9"/><text x="35" y="62.75" text-anchor="end">19</text><line x1="45" y1="15" x2="680" y2="15" stroke="#e5ece9"/><text x="35" y="19" text-anchor="end">25</text><rect x="95" y="106" width="52" height="84" rx="3" fill="#136f63"><title>Terpakai: 12</title></rect><rect x="305" y="64" width="52" height="126" rx="3" fill="#136f63"><title>Terpakai: 18</title></rect><rect x="515" y="15" width="52" height="175" rx="3" fill="#136f63"><title>Terpakai: 25</title></rect><rect x="150" y="169" width="52" height="21" rx="3" fill="#2e78bc"><title>Kosong: 3</title></rect><rect x="360" y="155" width="52" height="35" rx="3" fill="#2e78bc"><title>Kosong: 5</title></rect><rect x="570" y="120" width="52" height="70" rx="3" fill="#2e78bc"><title>Kosong: 10</title></rect><text x="150" y="212" text-anchor="middle">Kelas I</text><text x="360" y="212" text-anchor="middle">Kelas II</text><text x="570" y="212" text-anchor="middle">Kelas III</text></svg><div class="legend"><span><i style="background:#136f63"></i>Terpakai</span><span><i style="background:#2e78bc"></i>Kosong</span></div></div>
+    <div class="note">Realtime tanpa filter tanggal. Source: getKetersediaanTempatTidurPerkelas:2140. Status lain tidak otomatis masuk dua kelompok ini.</div>
+    <div class="tabs" role="tablist" aria-label="Contoh Tempat tidur saat ini"><button type="button" role="tab" id="tab-tempat-tidur-request" aria-controls="tempat-tidur-request" aria-selected="false" tabindex="-1" data-panel="tempat-tidur-request">Request</button><button type="button" role="tab" id="tab-tempat-tidur-response" aria-controls="tempat-tidur-response" aria-selected="true" data-panel="tempat-tidur-response">Response 200</button></div>
+    <pre id="tempat-tidur-request" role="tabpanel" aria-labelledby="tab-tempat-tidur-request" hidden><code>GET https://rsbm.example.com/api/smart-dashboard/charts/tempat-tidur
+Accept: application/json
+Authorization: Bearer &lt;TOKEN_INTEGRASI&gt;</code></pre><pre id="tempat-tidur-response" role="tabpanel" aria-labelledby="tab-tempat-tidur-response"><code>{
+  &quot;data&quot;: {
+    &quot;categories&quot;: [
+      &quot;Kelas I&quot;,
+      &quot;Kelas II&quot;,
+      &quot;Kelas III&quot;
+    ],
+    &quot;series&quot;: [
+      {
+        &quot;label&quot;: &quot;Terpakai&quot;,
+        &quot;data&quot;: [
+          12,
+          18,
+          25
+        ]
+      },
+      {
+        &quot;label&quot;: &quot;Kosong&quot;,
+        &quot;data&quot;: [
+          3,
+          5,
+          10
+        ]
+      }
+    ]
+  }
+}</code></pre>
+  </section>
+<section class="info" id="definitions"><span class="eyebrow">Data dictionary</span><h2>Definisi yang menjaga angka tetap bermakna</h2><ul><li><strong>Jenis pasien</strong> di sini adalah kelompok penjamin, bukan baru/lama . Nama dan ID final mengikuti master RS.</li><li><strong>Tren rawat inap:</strong> saldo akhir hari = saldo awal periode + masuk kumulatif − keluar kumulatif. Tanpa pergerakan, saldo tetap dibawa.</li><li><strong>Basis legacy:</strong> tanggal registrasi/pulang dan ruangan terakhir. Pasien pindahan dari IGD/RJ memerlukan histori perpindahan bila yang diinginkan tanggal admisi bangsal sebenarnya. Penjamin juga memakai penjamin terakhir, bukan histori saat admisi.</li><li><strong>Populasi sama:</strong> total jenis pasien ranap harus sama dengan jumlah Masuk pada tren ranap dalam periode yang sama. Fixture: 30 registrasi masuk; 30 pada seluruh kelompok penjamin. Saldo awal 40, keluar 27, saldo akhir 43.</li><li><strong>Registrasi ≠ pasien unik.</strong> Diagnosis menghitung kemunculan. Resep bukan kunjungan. Nilai layanan bukan kas diterima. Jangan mencampur satuan pada KPI total.</li><li><strong>Rasio BOR/ALOS/TOI/BTO/NDR/GDR dan pendapatan</strong> tetap tahap lanjutan setelah perhitungan dan definisi disahkan; tidak masuk dashboard contoh ini.</li></ul></section>
+<section class="info" id="errors"><span class="eyebrow">Response conventions</span><h2>Error & data kosong</h2><p>Kirim status HTTP yang sesuai dan code pada JSON body. Jangan mengirim HTML error atau mengubah kegagalan database menjadi angka nol.</p><pre><code>{
+  &quot;code&quot;: 400,
+  &quot;message&quot;: &quot;Rentang tanggal tidak valid&quot;
+}</code></pre><div class="table-wrap"><table><thead><tr><th>Status usulan</th><th>Makna</th></tr></thead><tbody><tr><td>400</td><td>Periode/filter tidak valid</td></tr><tr><td>401 / 403</td><td>Kredensial tidak valid / client tidak berhak</td></tr><tr><td>500 / 503</td><td>Kegagalan internal / sumber data tidak tersedia</td></tr></tbody></table></div><p>Untuk grafik garis/batang, categories dan setiap series.data harus sama panjang; angka berupa number. Tanggal tanpa kejadian diberi nol untuk seri pergerakan, bukan saldo. Top diagnosis kosong dapat memakai kategori “Tidak ada data” dan nilai 0. Array series kosong bisa membuat SMART menampilkan error.</p></section>
+<section class="info" id="acceptance"><span class="eyebrow">Delivery status</span><h2>Dari kontrak menuju integrasi live</h2><ol><li>Sahkan definisi registrasi ranap, admisi aktual, penjamin terakhir, dan periode.</li><li>Implementasikan repository agregat read-only dan adapter Go. Tenant/kdprofile terikat client di server.</li><li>Rekonsiliasi EIS pada periode sama, tanpa pergerakan dengan saldo awal, penjamin tidak dikenal, pasien pindahan, dan batas tengah malam.</li><li>Verifikasi autentikasi, isolasi tenant, JSON error, timeout, dan render/filter di SMART. Target respons dashboard di bawah 10 detik.</li></ol><p><strong>Batas bukti:</strong> source ditelaah statis; fixture dan halaman lokal dapat diperiksa terpisah. Mode PostgreSQL memerlukan konfigurasi dan rekonsiliasi terhadap DB RS; UAT SMART live belum dilakukan.</p><p>Acuan: <a href="https://smart.baliprov.go.id/api-documentation" target="_blank" rel="noopener noreferrer">Dokumentasi resmi SMART Bali ↗</a>. Penjelasan teknis/source lengkap tersedia pada README dalam paket dokumentasi.</p></section><footer class="foot">RSBM / API · Dokumentasi rancangan v0.3 · Agregat saja, tanpa identitas pasien · Offline tanpa CDN</footer>
+</main></div>
+<!-- Jhon | 2026-12-22 21:58 WITA | TAMBAH: Interaksi lokal pencarian dan tab contoh tanpa request jaringan. -->
+<script>
+const search=document.getElementById('endpoint-search');
+search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();let count=0;document.querySelectorAll('.endpoint').forEach(s=>{s.hidden=!s.dataset.search.includes(q);if(!s.hidden)count++});document.getElementById('no-results').hidden=count!==0;document.getElementById('search-count').textContent=q?count+' endpoint cocok':'';});
+function selectTab(button){const section=button.closest('.endpoint');section.querySelectorAll('[role=tab]').forEach(b=>{const active=b===button;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;document.getElementById(b.dataset.panel).hidden=!active;});}
+document.querySelectorAll('[role=tab]').forEach(button=>{button.addEventListener('click',()=>selectTab(button));button.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const tabs=Array.from(button.parentElement.querySelectorAll('[role=tab]'));const target=e.key==='Home'?tabs[0]:e.key==='End'?tabs[tabs.length-1]:tabs[(tabs.indexOf(button)+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];selectTab(target);target.focus();});});
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{search.value='';search.dispatchEvent(new Event('input'));}));
+</script></body></html>

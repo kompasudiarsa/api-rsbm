@@ -1,0 +1,38 @@
+[
+  {
+    "path": "cmd/rsbm-api/main.go",
+    "sha256": "ec885e124254e1bf3ec6f29ad912085e72fb0925b432c1fc9517e988c6b87492"
+  },
+  {
+    "path": "internal/service/config.go",
+    "sha256": "274d3ff44864a488eb7cfeecc6afbd3ad119fb056243c463d91d9e4d3dacca42"
+  },
+  {
+    "path": "internal/service/env.go",
+    "sha256": "ea7d746b1c9945c76048d428aa080f86eefcee4e005c805f30521f6ec76d879e"
+  },
+  {
+    "path": "internal/service/env_test.go",
+    "sha256": "207e7f6064b88e63fbfbbcee5759ecf208bcfe6c63418fcb869f48cb75241e66"
+  },
+  {
+    "path": "go.mod",
+    "sha256": "d002665776f95ba7ce70c4365ad9ea7f928cc6773092c2ea7c39a481bbe5c69b"
+  },
+  {
+    "path": "go.sum",
+    "sha256": "2e1181d09482380cd5a31333d19dec1f8214a5275d492f046078dcfe27934010"
+  },
+  {
+    "path": "README.md",
+    "sha256": "f26e5fe0e38ea5a6225585803a5f7b51bf0e0f7660288fcff19d119c73c79278"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "61a6dbda946bc5fef70183e5c81284f7f59f7f250ddfa6a0982d162a79fe12d8"
+  },
+  {
+    "path": ".env.example",
+    "sha256": "42d73f0257b0ec9e8ab03aae90f48fc75c0451bdc18ccdae74ed880b7d7f184d"
+  }
+]

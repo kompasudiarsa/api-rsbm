@@ -1,0 +1,10 @@
+# Jhon | 2026-12-22 22:24 WITA | TAMBAH: Konfigurasi lokal dan hasil build tidak masuk source.
+config/local.json
+.env
+# Jhon | 2026-12-23 08:38 WITA | TAMBAH: Varian ENV privat diabaikan; hanya template boleh dibagikan.
+.env.*
+!.env.example
+backups/
+*.log
+bin/
+private/

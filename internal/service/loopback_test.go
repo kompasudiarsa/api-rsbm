@@ -1,0 +1,4 @@
+// Jhon | 2026-12-23 09:10 WITA | TAMBAH: HTTP development tidak boleh terekspos melalui listener non-loopback.
+package service
+import("encoding/json";"strings";"testing")
+func TestPostgresDevelopmentLoopback(t *testing.T){c:=testConfig(t);c.Mode="postgres";c.DatabaseEnv="RSBM_DATABASE_URL";c.Clients[0].OutpatientDepartments=[]int64{18};c.Clients[0].InpatientDepartments=[]int64{16};c.Clients[0].VisitorDepartments=[]int64{18,16};for _,listen:=range []string{"127.0.0.1:8088","0.0.0.0:8088","10.0.0.1:8088"}{c.Listen=listen;b,_:=json.Marshal(c);_,e:=LoadConfig(strings.NewReader(string(b)),func(n string)string{if n=="RSBM_DATABASE_URL"{return "postgres://example:example@localhost/example?sslmode=verify-full"};if n=="RSBM_SMART_TOKEN"{return testToken};return ""});if (e==nil)!=(listen=="127.0.0.1:8088"){t.Fatalf("listener %s validation mismatch",listen)}}}

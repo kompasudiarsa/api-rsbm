@@ -1,0 +1,871 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "API RSBM — SMART Bali",
+    "version": "0.3.0",
+    "description": "Basis registrasi EIS/ruangan terakhir. Satu mode periode per request; realtime tanpa tanggal. Header X-RSBM-Data-Mode menandai demo. Error berisi code/message."
+  },
+  "paths": {
+    "/api/smart-dashboard/dashboards/pelayanan": {
+      "get": {
+        "summary": "Konfigurasi dashboard pelayanan",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/dashboards/tempat-tidur": {
+      "get": {
+        "summary": "Konfigurasi dashboard realtime",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/charts/pengunjung": {
+      "get": {
+        "summary": "Data agregat pengunjung",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/charts/tren-rajal": {
+      "get": {
+        "summary": "Data agregat tren-rajal",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/charts/tren-ranap": {
+      "get": {
+        "summary": "Data agregat tren-ranap",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/charts/ranap-jenis-pasien": {
+      "get": {
+        "summary": "Data agregat ranap-jenis-pasien",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/charts/rs-jenis-pasien": {
+      "get": {
+        "summary": "Data agregat rs-jenis-pasien",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/charts/top-diagnosis": {
+      "get": {
+        "summary": "Data agregat top-diagnosis",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_month",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "start_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          },
+          {
+            "name": "end_year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Pilih tepat satu mode periode; pasangan start/end wajib lengkap. WITA."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    },
+    "/api/smart-dashboard/charts/tempat-tidur": {
+      "get": {
+        "summary": "Data agregat tempat-tidur",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Wrapper data SMART"
+          },
+          "400": {
+            "description": "Periode/query tidak valid"
+          },
+          "401": {
+            "description": "Token tidak valid"
+          },
+          "403": {
+            "description": "Scope tidak diizinkan"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Sumber data belum tersedia"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}

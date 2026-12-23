@@ -1,0 +1,198 @@
+{
+  "info": {
+    "name": "RSBM API v0.3 — Development PASEK-SYSDEV",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "API development loopback PC PASEK-SYSDEV. Token sengaja kosong. Ambil token dari file private/dev-token.txt di PC, lalu isi variable token secara lokal di Postman tanpa membagikan nilainya. Tidak ada request menulis data. 9 endpoint dashboard/chart + health/readiness + contoh periode. Demo bukan DB RS."
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:18089",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "start_date",
+      "value": "2026-12-20",
+      "type": "string"
+    },
+    {
+      "key": "end_date",
+      "value": "2026-12-22",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health — Tanpa Token",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "url": "{{base_url}}/healthz"
+      }
+    },
+    {
+      "name": "Readiness",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/readyz"
+      }
+    },
+    {
+      "name": "Dashboard Pelayanan",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/dashboards/pelayanan?start_date={{start_date}}&end_date={{end_date}}",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Dashboard Tempat Tidur",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/dashboards/tempat-tidur",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Registrasi per Instalasi",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/charts/pengunjung?start_date={{start_date}}&end_date={{end_date}}",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Tren Rawat Jalan",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/charts/tren-rajal?start_date={{start_date}}&end_date={{end_date}}",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Tren Rawat Inap",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/charts/tren-ranap?start_date={{start_date}}&end_date={{end_date}}",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Rawat Inap per Jenis Pasien",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/charts/ranap-jenis-pasien?start_date={{start_date}}&end_date={{end_date}}",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Kunjungan RS per Jenis Pasien",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/charts/rs-jenis-pasien?start_date={{start_date}}&end_date={{end_date}}",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Top Diagnosis",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/charts/top-diagnosis?start_date={{start_date}}&end_date={{end_date}}",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Tempat Tidur Saat Ini",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/smart-dashboard/charts/tempat-tidur",
+        "description": "Dijalankan dari Postman desktop di PC PASEK-SYSDEV. Mode demo; data sintetis. Auth diwarisi dari collection."
+      }
+    },
+    {
+      "name": "Tren Rawat Inap — Bulanan",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/smart-dashboard/charts/tren-ranap?month=2026-12"
+      }
+    },
+    {
+      "name": "Tren Rawat Jalan — Tahunan",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/smart-dashboard/charts/tren-rajal?year=2026"
+      }
+    }
+  ]
+}

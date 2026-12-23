@@ -1,0 +1,27 @@
+﻿{
+    "listen":  "127.0.0.1:18089",
+    "public_base_url":  "http://127.0.0.1:18089",
+    "mode":  "demo",
+    "max_days":  3660,
+    "max_buckets":  400,
+    "query_timeout_seconds":  8,
+    "requests_per_minute":  120,
+    "clients":  [
+                    {
+                        "id":  "smart-rsbm",
+                        "profile_id":  1,
+                        "token_env":  "RSBM_SMART_TOKEN",
+                        "previous_token_env":  "RSBM_SMART_TOKEN_PREVIOUS",
+                        "scopes":  [
+                                       "dashboard:read",
+                                       "chart:pengunjung",
+                                       "chart:tren-rajal",
+                                       "chart:tren-ranap",
+                                       "chart:ranap-jenis-pasien",
+                                       "chart:rs-jenis-pasien",
+                                       "chart:top-diagnosis",
+                                       "chart:tempat-tidur"
+                                   ]
+                    }
+                ]
+}
